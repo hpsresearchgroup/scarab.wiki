@@ -1,1 +1,1 @@
-[How do you decouple emulation and simulation? Do you simulate instructions in order of sequence (as most PIN based simulators do) or order of execution?](https://github.com/hpsresearchgroup/scarab/wiki/How-do-you-decouple-emulation-and-simulation%3F-Do-you-simulate-instructions-in-order-of-sequence-(as-most-PIN-based-simulators-do)-or-order-of-execution%3F)
+[Does Scarab simulate instructions in order of sequence or order of execution?](https://github.com/hpsresearchgroup/scarab/wiki/Does-Scarab-simulate-instructions-in-order-of-sequence-or-order-of-execution%3F)
